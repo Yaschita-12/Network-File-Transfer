@@ -1,0 +1,10 @@
+﻿backup/
+received_files/
+transfer_history.jsonl
+yash.png
+sample.txt
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
