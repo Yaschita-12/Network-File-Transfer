@@ -8,3 +8,11 @@ __pycache__/
 .venv/
 venv/
 .env
+
+backup/
+backup_v2/
+backup_v3/
+client_downloads/
+client_history.jsonl
+server_config.json
+__pycache__/
